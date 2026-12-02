@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T00:32:30+00:00",
+  "fetched_at": "2026-12-02T09:38:26+00:00",
   "location": "Fremantle, WA",
   "radius_km": 10,
   "events": [
@@ -61,6 +61,21 @@
       "price": "Free",
       "age_restriction": "All Ages",
       "url": "https://www.eventfinda.com.au/2026/rpyc-crawley-christmas-markets/perth",
+      "status": "active"
+    },
+    {
+      "id": 403939,
+      "name": "Unshakeable Happiness: How to Live With Confidence, Compassion and Joy",
+      "description": "Public talk with international guest teacher Buddhist nun Gen-la Kelsang Kunsang\r\n\r\nESCAPE FROM THE BUSYNESS of the festive season and enjoy a peaceful, uplifting evening of wisdom and meditation at the Fremantle Town ...",
+      "venue": "Fremantle Town Hall, Fremantle, Western Australia",
+      "address": "",
+      "category": "Mind & Body",
+      "datetime_start": "2026-12-16 19:00:00",
+      "datetime_end": "2026-12-16 20:30:00",
+      "is_free": true,
+      "price": "Free",
+      "age_restriction": "13+",
+      "url": "https://www.eventfinda.com.au/2026/unshakeable-happiness-how-to-live-with-confidence-compassion-and-joy/perth/fremantle",
       "status": "active"
     },
     {
