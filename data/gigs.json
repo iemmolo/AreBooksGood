@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T20:30:47+00:00",
+  "fetched_at": "2026-12-17T03:45:47+00:00",
   "location": "Fremantle, WA",
   "radius_km": 10,
   "events": [
@@ -49,21 +49,6 @@
       "status": "active"
     },
     {
-      "id": 403939,
-      "name": "Unshakeable Happiness: How to Live With Confidence, Compassion and Joy",
-      "description": "Public talk with international guest teacher Buddhist nun Gen-la Kelsang Kunsang\r\n\r\nESCAPE FROM THE BUSYNESS of the festive season and enjoy a peaceful, uplifting evening of wisdom and meditation at the Fremantle Town ...",
-      "venue": "Fremantle Town Hall, Fremantle, Western Australia",
-      "address": "",
-      "category": "Mind & Body",
-      "datetime_start": "2026-12-16 19:00:00",
-      "datetime_end": "2026-12-16 20:30:00",
-      "is_free": false,
-      "price": "",
-      "age_restriction": "13+",
-      "url": "https://www.eventfinda.com.au/2026/unshakeable-happiness-how-to-live-with-confidence-compassion-and-joy/perth/fremantle",
-      "status": "active"
-    },
-    {
       "id": 405383,
       "name": "Family Fun at the Circus Substation ",
       "description": "Bring the family along to the Circus Substation in Fremantle for a relaxed session of circus play, where you can explore, experiment and have a go at a range of beginner circus skills.\r\n\r\nPlease note: This is a casual, ...",
@@ -76,6 +61,21 @@
       "price": "",
       "age_restriction": "Family Friendly",
       "url": "https://www.eventfinda.com.au/2026/family-fun-at-the-circus-substation/perth",
+      "status": "active"
+    },
+    {
+      "id": 406067,
+      "name": "Snack NYE 2026",
+      "description": "SNACK NYE returns to Claremont Showground on Thursday 31 December 2026. Doors open at 5pm. The night finishes at 1am.\r\n\r\nIt runs across six stages. The Acropolis is the new main stage, 60 metres long and 30 metres ...",
+      "venue": "Claremont Showground, Claremont, Western Australia",
+      "address": "",
+      "category": "Festivals",
+      "datetime_start": "2026-12-31 17:00:00",
+      "datetime_end": "2027-01-01 01:00:00",
+      "is_free": false,
+      "price": "",
+      "age_restriction": "18+",
+      "url": "https://www.eventfinda.com.au/2026/snack-nye-2026/perth/claremont",
       "status": "active"
     }
   ],
